@@ -124,3 +124,4 @@ Do **not** disconnect the embedded devices: the hot cocoa machine and the digita
 ## Completion
 1. Click **Case file** (top-left) and check that it shows 5/5 clues.
 2. Click **Exit lab** (top-right) to finish.
+#author :**Dawit Nigus**
